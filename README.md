@@ -5,14 +5,14 @@ La aplicación y sus archivos de configuración están dentro de `front/`.
 ## Requisitos
 
 - Node.js 20.9 o posterior
-- pnpm 11.13.1 (se puede activar con `corepack enable`)
+- Bun 1.5 o superior
 
 ## Desarrollo
 
 ```sh
 cd front
-pnpm install
-pnpm dev
+bun install
+bun run dev
 ```
 
 La aplicación estará disponible en <http://localhost:3000>.
@@ -21,8 +21,8 @@ La aplicación estará disponible en <http://localhost:3000>.
 
 ```sh
 cd front
-pnpm build
-pnpm start
+bun run build
+bun run start
 ```
 
-También se pueden ejecutar `pnpm lint`, `pnpm typecheck` e `indexnow` desde `front/`.
+También se pueden ejecutar `bun run lint`, `bun run typecheck` y `bun run indexnow` desde `front/`.
